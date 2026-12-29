@@ -1,5 +1,8 @@
 import hmac
 import os
+
+from dotenv import load_dotenv
+
 import secrets
 import sqlite3
 import time
@@ -29,7 +32,7 @@ GENERIC_LOGIN_ERROR = "username atau password salah"
 
 
 def create_app():
-    app = Flask(__name__)
+    app = Flask(__name__, template_folder="tampilan")
 
     secret_key = os.environ.get("SECRET_KEY")
     if not secret_key:
@@ -265,7 +268,7 @@ def create_app():
 
     return app
 
-
+load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
 app = create_app()
 
 if __name__ == "__main__":
