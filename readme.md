@@ -50,3 +50,9 @@ Untuk  memakainnya cukup gunakan cmd seperti format dibawah ini
 
 lalu buka http://127.0.0.1:5000 — database SQLite dibuat otomatis dari
 schema.sql
+## Hasil tes
+
+![App Screenshot](img/tescsrf.png)
+
+![App Screenshot](img/tessql.png)
+
